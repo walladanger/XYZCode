@@ -135,7 +135,7 @@
     "tailwindcss": "^4.2.2",
     "tsup": "^8.5.0",
     "typescript": "^6.0.2",
-    "vite": "^8.0.2",
+    "vite": "^8.1.7",
     "wdio-electron-service": "^9.2.1",
     "webdriverio": "^9.27.0"
   },
